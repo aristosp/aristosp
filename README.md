@@ -1,10 +1,15 @@
-Hi, I am Aristeidis Papadopoulos, a PhD student at the Electronic & Electrical Engineering Dept. Of Trinity College Dublin. I am an ambitious graduate from the Electrical & Computer Engineering (ECE) Department from Democritus University Of Thrace. My interest include,
-but are not limited in the following:
+# Hi, I'm Aristeidis 👋
 
--> Speech Recognition
+PhD student in **Electronic & Electrical Engineering at Trinity College Dublin**, exploring how machines can better hear, understand, and learn from us.
 
--> Machine Learning
+Before that, I graduated from the **Electrical & Computer Engineering Department at Democritus University of Thrace**. These days, my curiosity is drawn to:
 
--> Multi-modalality in Speech
+- 🗣️ **Speech recognition** — helping computers catch every word
+- 🧠 **Machine learning** — teaching machines to find patterns
+- 🎙️ **Multimodal speech** — bringing different signals together to understand more
 
-In my repository you can find the projects I have worked on, during my university courses and during my free-time.
+## What's on this GitHub?
+
+A collection of projects from university courses and free-time experiments. Some are for learning, some are for building, and all are part of the journey.
+
+If it involves speech, sound, or a model learning from data, I'm probably interested. ✨
